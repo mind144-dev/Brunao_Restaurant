@@ -1,0 +1,59 @@
+.container {
+    text-align: center;
+    align-items: flex-start;
+    
+
+}
+
+header {
+    background-color: yellow;
+    object-fit: cover;
+}
+
+
+header h1 {
+    padding-top: 10px;
+    font-size: 75px;
+    
+}
+
+header p {
+    font-size: 30px;
+}
+
+header img {
+    display: block;
+    margin-left: 25%;
+    align-items: center;
+    border-radius: 10px;
+    object-fit: cover;
+    
+}
+
+header button {
+    display: center;
+    padding: 10px 40px;
+    background-color: black;
+    color: white;
+    margin: 20px;
+    position: top;
+    box-sizing: border-box;
+
+}
+
+.about {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+}
+
+.imgAbout1 {
+    width: 150px;
+}
+
+.texto {
+    text-align: center;
+    
+}
+
+
